@@ -1,0 +1,102 @@
+Name:Amna Ali
+Roll number:FA24-BBA-012
+Subject:Programming language for Business Analytics
+Submitted to:Sameet Fatima
+                  
+                                                                  Assignment#1
+
+
+
+Q. 1: How can you break down the trip planning process into smaller,manageable tasks?
+
+
+Decomposition involves breaking down a large, complex task into smaller, manageable parts.
+
+
+.Transportation: Research and book your mode of travel (such as by car or bus), confirm the route, and consider the time and cost involved.
+
+.Accommodation: Search and reserve a suitable place to stay based on your budget, location, and others’ reviews.
+
+.Itinerary Planning: Create a list of places to visit, such as Mall Road, Pindi Point, and Patriata, along with the activities you wish to do.
+
+.Budgeting: Calculate the total amount needed for transport, lodging, meals, activities, and any other expenses.
+
+.Packing: Prepare a list of essential items to bring, including clothing, toiletries, medicines, and necessary documents (like IDs and booking details).
+
+.Food: Identify places to eat and learn about the local cuisine.
+
+
+
+Q. 2: What patterns can you identify from your past travel experiences?
+
+
+Pattern recognition is the process of identifying similar elements from previous experiences to aid in current planning.
+
+.Weather: Murree is typically cooler and more foggy compared to the city.
+
+From past trips, it is clear that you will need warm clothing and an umbrella.
+
+.Crowds: Popular spots tend to be more crowded on weekends and holidays.
+
+Visiting early in the morning is a good strategy to avoid large crowds.
+
+.Budget: There are often unexpected costs like snacks or entry fees.
+
+From previous trips, it is advisable to increase your budget by 10% to cover these extra expenses.
+
+.Traffic: Roads leading to hill stations can be congested.
+
+A common trend is to leave early to avoid the heaviest traffic.
+
+
+Q. 3: What are the essential elements to consider when planning a trip? 
+
+
+Abstraction means focusing on the most important factors while ignoring unnecessary details.
+
+
+.Core Destination: Murree, Pakistan.
+
+(We can temporarily ignore other hill stations.)
+
+.Key Constraints: Budget (e.g., Rs. 15,000 for two people) and Time (e.g., Friday evening to Sunday afternoon).
+
+.Essential Requirements: A confirmed hotel booking, arranged transport, and a visit to 2-3 main attractions.
+
+.Critical Information: The weather forecast for your planned weekend and the condition of the roads.
+
+(We can ignore things like numerous hotel options, every restaurant menu, or activities that are too expensive or time-consuming.)
+
+
+
+Q. 4: How can you create a step-by-step plan to ensure a successful trip?
+
+
+An algorithm is a structured sequence of steps to solve a problem.
+
+
+Here is a step-by-step guide for planning your trip:
+
+1.Set Your Goal and Budget: Decide on your total expense (e.g., Rs. 15,000) and what you hope to experience (e.g., enjoy the beautiful views).
+
+2.Check the Weather: Look up the forecast for Murree on your planned weekend.
+
+3.Book Transportation: Choose whether you’ll drive or take a bus. If driving, ensure your car is ready; if using a bus, book your ticket online.
+
+4.Book Accommodation: Read reviews and select a hotel that fits your budget and is close to Mall Road.
+
+5.Create a Rough Itinerary:
+
+Day 1 (Friday): Drive to Murree, check into your hotel, and stroll through Mall Road in the evening.
+
+Day 2 (Saturday): Visit Pindi Point and Patriata in the morning.Enjoy local food in the evening.
+
+Day 3 (Sunday): Buy souvenirs, have breakfast, and leave by 12 PM.Drive back home.
+
+6.Pack: Based on the weather, bring warm clothing, jackets, comfortable shoes, medicine, and chargers.
+
+7.Prepare Documents: Keep cash, IDs, and all confirmation details (hotel, bus) in one place.
+
+8.Carry Out the Plan: Start your trip, but be ready to adjust if something unexpected happens (like bad weather).
+
+9.Review After the Trip: Reflect on what worked and what didn’t to improve the plan for future trips.
